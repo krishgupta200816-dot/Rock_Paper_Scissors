@@ -1,8 +1,3 @@
-# Rock_Paper_Scissors
-A terminal-based Stone Paper Scissors game built using Python and Rich.
-
-
-
 # ✊ Stone Paper Scissors
 
 A simple terminal-based Stone Paper Scissors game built using Python.
